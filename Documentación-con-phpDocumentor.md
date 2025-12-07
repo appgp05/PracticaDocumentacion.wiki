@@ -20,5 +20,5 @@ function sumar($a, $b) {
     return $a + $b;
 }
 ```
-##Resultado documentación
+## Resultado documentación
 <img width="1811" height="922" alt="image" src="https://github.com/user-attachments/assets/990e322a-d653-49bf-ba31-9bedc093bc43" />
