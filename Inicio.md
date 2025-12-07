@@ -28,27 +28,5 @@ La estructura del proyecto está organizada de la siguiente manera:
 
 **JavaScript** y **PHP** han sido los lenguajes utilizados en este repositorio. A continuación, se presenta un ejemplo de cómo se genera la documentación para ambos lenguajes.
 
-#### Ejemplo de Código en JavaScript
-
-```javascript
-/**
- * Función para sumar dos números.
- * @param {number} a - Primer número
- * @param {number} b - Segundo número
- * @returns {number} Resultado de la suma
- */
-function sumar(a, b) {
-  return a + b;
-}
-
-
-/**
- * Función para sumar dos números.
- *
- * @param int $a Primer número
- * @param int $b Segundo número
- * @return int Resultado de la suma
- */
-function sumar($a, $b) {
-    return $a + $b;
-}
+Para conocer más acerca de la documentación cada uno visite las págians correspondientes de la misma wiki:
+[Documentación con phpDocumentor]
