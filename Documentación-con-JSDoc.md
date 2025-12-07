@@ -1,6 +1,7 @@
-## Ejemplo de código en php
+#### Ejemplo de código en php
 
-`
+
+```javascript
 /**
  * Función para sumar dos números.
  * @param {number} a - Primer número
@@ -10,5 +11,5 @@
 function sumar(a, b) {
   return a + b;
 }
-`
+
 
