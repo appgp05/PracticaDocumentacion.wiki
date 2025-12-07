@@ -29,4 +29,4 @@ La estructura del proyecto está organizada de la siguiente manera:
 **JavaScript** y **PHP** han sido los lenguajes utilizados en este repositorio. A continuación, se presenta un ejemplo de cómo se genera la documentación para ambos lenguajes.
 
 Para conocer más acerca de la documentación cada uno visite las págians correspondientes de la misma wiki:
-[Documentación con phpDocumentor](https://github.com/appgp05/PracticaDocumentacion/wiki/)
+[Documentación con phpDocumentor](https://github.com/appgp05/PracticaDocumentacion/wiki/Documentaci%C3%B3n-con-phpDocumentor)
