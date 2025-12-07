@@ -18,3 +18,6 @@ JSDoc utiliza una sintaxis especial para describir las funciones y los parámetr
 function sumar(a, b) {
   return a + b;
 }
+```
+## Resultado documentación
+<img width="1803" height="926" alt="image" src="https://github.com/user-attachments/assets/ee1c54af-0184-41c3-940f-391043e43b3e" />
