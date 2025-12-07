@@ -1,15 +1,15 @@
 # Repositorio de Prácticas de Documentación
 
-Este repositorio contiene las prácticas de documentación realizadas para los lenguajes **JavaScript** y **PHP**. Se han utilizado varias herramientas para facilitar y mejorar el proceso de documentación en ambos lenguajes.
+Este repositorio contiene las **prácticas de documentación** realizadas para los lenguajes **JavaScript** y **PHP**. Se han utilizado varias herramientas para facilitar y mejorar el proceso de documentación en ambos lenguajes.
 
 ## Herramientas Utilizadas
 
 A continuación se describen las herramientas y librerías utilizadas en este repositorio:
 
-- **npm**: Gestor de paquetes para proyectos JavaScript
-- **composer**: Gestor de paquetes para proyectos PHP
-- **jsdoc**: Herramienta para generar documentación en JavaScript
-- **phpDocumentor**: Herramienta para generar documentación en PHP
+- **_npm_**: Gestor de paquetes para proyectos JavaScript
+- **_composer_**: Gestor de paquetes para proyectos PHP
+- **_jsdoc_**: Herramienta para generar documentación en JavaScript
+- **_phpDocumentor_**: Herramienta para generar documentación en PHP
 
 ### Enlaces útiles:
 - [phpDocumentor](https://phpdoc.org/)
