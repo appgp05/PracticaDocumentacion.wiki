@@ -1,7 +1,3 @@
-# Documentación con JSDoc
-
-JSDoc es una herramienta ampliamente utilizada para generar documentación para código JavaScript. En esta sección, te explicamos cómo usar JSDoc para documentar tu código JavaScript de forma eficiente.
-
 ## ¿Qué es JSDoc?
 
 JSDoc es una herramienta que extrae comentarios del código fuente y los convierte en documentación HTML. Estos comentarios proporcionan detalles sobre las funciones, parámetros y valores de retorno, lo que facilita la comprensión y el uso del código.
