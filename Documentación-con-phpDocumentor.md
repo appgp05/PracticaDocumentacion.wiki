@@ -1,5 +1,3 @@
-phpDocumentor es una herramienta similar a JSDoc, pero orientada a proyectos PHP. Permite generar documentación de tu código PHP de manera automática a partir de los comentarios estructurados en el código.
-
 ## ¿Qué es phpDocumentor?
 
 phpDocumentor es una herramienta para crear documentación en HTML de código PHP, y es especialmente útil para proyectos grandes y complejos. Al igual que JSDoc, phpDocumentor permite extraer la información de los comentarios estructurados en el código PHP y generar una documentación legible para otros desarrolladores.
